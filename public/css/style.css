@@ -1,0 +1,119 @@
+/* Global */
+body {
+  background-color: #f4f6f9; /* softer gray */
+  font-family: "Segoe UI", Roboto, sans-serif;
+  color: #333;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 1.3rem;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ffc107 !important; /* gold highlight */
+}
+
+/* Card styling */
+.card {
+  border-radius: 15px;
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 12px 24px rgba(0,0,0,0.15);
+}
+
+.card img {
+  object-fit: fill;
+  height: 300px;
+  border-bottom: 1px solid #eee;
+  object-position: center;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border: none;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #dc3545, #a71d2a);
+  border: none;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745, #1c7430);
+  border: none;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #ffc107, #e0a800);
+  border: none;
+  color: #212529;
+}
+
+/* Tables */
+.table-dark {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-dark th, 
+.table-dark td {
+  text-align: center;
+  vertical-align: middle;
+  padding: 14px;
+}
+
+.table-dark th {
+  background-color: #212529 !important;
+  font-weight: 600;
+}
+
+/* Offcanvas */
+.offcanvas {
+  background: #1c1f24;
+}
+
+.offcanvas-title {
+  font-weight: 600;
+  color: #ffc107;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

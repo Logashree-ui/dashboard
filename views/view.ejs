@@ -1,0 +1,16 @@
+<h3>All Products</h3>
+<div class="row">
+  <% products.forEach(p => { %>
+    <div class="col-md-3 mb-3">
+      <div class="card fade-in">
+        <img src="<%= p.image %>" class="card-img-top" height="200">
+        <div class="card-body">
+          <h5 class="card-title"><%= p.name %></h5>
+          <p class="card-text">₹<%= p.price.toFixed(2) %></p>
+          <a href="/show/<%= p.id %>" class="btn btn-primary btn-sm">Show</a>
+          <a href="/delete/<%= p.id %>" class="btn btn-danger btn-sm">Delete</a>
+        </div>
+      </div>
+    </div>
+  <% }) %>
+</div>

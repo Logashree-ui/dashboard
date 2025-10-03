@@ -1,0 +1,26 @@
+<div class="card flex-row p-3">
+  <img src="<%= product.image %>" width="250" height="250" class="me-3">
+  <div>
+    <h4><%= product.name %></h4>
+    <p>₹<%= product.price.toFixed(2) %></p>
+    <p><%= product.description || "No description available." %></p>
+
+    <!-- Stars -->
+    <p>⭐⭐⭐⭐☆ (4/5)</p>
+
+    <!-- Size Selection -->
+    <form method="POST" action="/cart/add">
+      <input type="hidden" name="productId" value="<%= product.id %>">
+      <label>Select Size</label>
+      <select class="form-select w-50 mb-3" name="size">
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+        <option>XXL</option>
+      </select>
+      <button type="submit" class="btn btn-warning">Add to Cart</button>
+      <a href="/cart" class="btn btn-success">Buy Now</a>
+    </form>
+  </div>
+</div>
