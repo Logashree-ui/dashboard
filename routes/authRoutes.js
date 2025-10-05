@@ -3,7 +3,7 @@ import { loginPage, loginUser, logoutUser } from "../controllers/authController.
 
 const router = express.Router();
 
-router.get("/", loginPage);
+router.get("/login", loginPage);
 router.post("/login", loginUser);
 router.get("/logout", logoutUser);
 

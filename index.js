@@ -29,16 +29,20 @@ app.use(session({
   saveUninitialized: true
 }));
 
+app.get("/", (req, res) => {
+  res.redirect("/auth/login");
+});
+
 // --------------------
 // Routes
 // --------------------
-app.use("/", authRoutes);
+app.use("/auth", authRoutes);
 app.use("/", productRoutes);
 app.use("/", cartRoutes);
 
 // --------------------
 // Start server
 // --------------------
-app.listen(3000, () => {
-  console.log("✅ Server running on http://localhost:3000");
+app.listen(4000, () => {
+  console.log("✅ Server running on http://localhost:4000");
 });

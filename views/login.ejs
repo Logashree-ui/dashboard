@@ -29,8 +29,8 @@
     <h3>Admin Login</h3>
     <% if (typeof error !== "undefined") { %>
       <div class="alert alert-danger"><%= error %></div>
-    <% } %>
-    <form method="post" action="/login">
+      <% } %>
+    <form method="post" action="/auth/login">
       <div class="mb-3">
         <input type="text" class="form-control" name="username" placeholder="Username" required>
       </div>
